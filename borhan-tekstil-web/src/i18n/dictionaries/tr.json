@@ -1,0 +1,259 @@
+{
+  "meta": {
+    "title": "Borhan Tekstil — Kumaş, Hazır Giyim & İhracat",
+    "template": "%s | Borhan Tekstil",
+    "description": "Borhan Tekstil A.Ş. — kumaş üretimi, hazır giyim ve ihracat. Borhan Holding güvencesiyle, ISO 9001 kalitesinde OEM/ODM üretim ve yakında AI Sanal Deneme Kabini.",
+    "keywords": "Borhan Tekstil, kumaş üretimi, hazır giyim, tekstil ihracat, OEM ODM, private label, AI virtual try-on, sanal deneme kabini"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "collections": "Koleksiyonlar",
+    "tryOn": "AI Deneme Kabini",
+    "export": "İhracat & B2B",
+    "contact": "İletişim",
+    "cta": "Teklif Al"
+  },
+  "common": {
+    "comingSoon": "Yakında",
+    "new": "Yeni",
+    "learnMore": "Daha Fazla",
+    "getQuote": "Teklif İste",
+    "viewAll": "Tümünü Gör",
+    "viewCollection": "Koleksiyonu Gör",
+    "tryNow": "Üzerimde Dene",
+    "explore": "Keşfet",
+    "send": "Gönder",
+    "sending": "Gönderiliyor…",
+    "backHome": "Ana Sayfaya Dön",
+    "menu": "Menü",
+    "close": "Kapat",
+    "group": "Borhan Holding Kuruluşu"
+  },
+  "footer": {
+    "tagline": "Tekstilden dijitale. Kalite, ihracat ve teknolojiyi bir araya getiren köklü bir üretim markası.",
+    "company": "Şirket",
+    "explore": "Keşfet",
+    "group": "Grup Şirketleri",
+    "contact": "İletişim",
+    "holding": "Borhan Holding",
+    "construction": "Borhan İnşaat",
+    "marble": "Borhan Mermer",
+    "rights": "Tüm hakları saklıdır.",
+    "address": "Borhan Holding Genel Merkezi, Türkiye",
+    "legalPrivacy": "KVKK & Gizlilik",
+    "legalTerms": "Kullanım Koşulları",
+    "newsletterTitle": "Gelişmelerden haberdar olun",
+    "newsletterDesc": "Yeni koleksiyonlar ve AI Deneme Kabini lansmanı için e-posta bırakın.",
+    "newsletterPlaceholder": "E-posta adresiniz",
+    "subscribe": "Abone Ol",
+    "newsletterSuccess": "Teşekkürler! Sizi gelişmelerden haberdar edeceğiz."
+  },
+  "home": {
+    "hero": {
+      "badge": "Borhan Holding Kuruluşu · Est. 2006",
+      "titleLine1": "Kumaştan",
+      "titleHighlight": "geleceğe",
+      "titleLine2": "dokunan marka",
+      "subtitle": "Dokuma, örme ve özel kumaştan hazır giyime; Avrupa ve Orta Doğu’ya ihracat yapan, ISO 9001 kalitesinde OEM/ODM üretim gücü. Şimdi yapay zeka ile yeniden tanımlanıyor.",
+      "ctaPrimary": "Koleksiyonları Keşfet",
+      "ctaSecondary": "AI Deneme Kabini",
+      "scroll": "Aşağı kaydır"
+    },
+    "stats": {
+      "title": "Rakamlarla Borhan Tekstil",
+      "founded": "Kuruluş",
+      "foundedValue": "2006",
+      "markets": "İhracat Pazarı",
+      "marketsValue": "3 Kıta",
+      "capacity": "Yıllık Kapasite",
+      "capacityValue": "Yüksek Tonaj",
+      "quality": "Kalite Belgesi",
+      "qualityValue": "ISO 9001"
+    },
+    "collections": {
+      "label": "Koleksiyonlar",
+      "title": "Her zevke ve sezona uygun üretim",
+      "desc": "Erkek, kadın ve çocuk koleksiyonları; private label ve markanıza özel üretim seçenekleriyle.",
+      "cta": "Tüm Koleksiyonlar"
+    },
+    "tryOn": {
+      "label": "AI Virtual Try-On",
+      "title": "Sanal Deneme Kabini",
+      "desc": "Müşteri, ürünü satın almadan önce kendi fotoğrafı üzerinde sanal olarak deniyor. Yapay zeka ile renk, beden ve desen anında değişiyor — Türkiye’de markaya özel sunan ilk markalardan biri olma fırsatı.",
+      "bullet1": "Satış dönüşümünde +%35 hedef",
+      "bullet2": "İade oranında −%28 düşüş",
+      "bullet3": "Ortalama sepette +%18 artış",
+      "cta": "Nasıl Çalışır?",
+      "badge": "Yakında"
+    },
+    "export": {
+      "label": "İhracat & B2B",
+      "title": "Dünya pazarına üreten güç",
+      "desc": "Avrupa, Orta Doğu ve Afrika pazarlarına doğrudan ihracat; toptan alıcılar için özel fiyat, MOQ ve OEM/ODM üretim çözümleri.",
+      "feature1Title": "OEM / ODM Üretim",
+      "feature1Desc": "Markanıza özel tasarım, üretim ve private label hizmetleri.",
+      "feature2Title": "Doğrudan İhracat",
+      "feature2Desc": "AB, Orta Doğu ve Afrika pazarlarına lojistik dahil ihracat.",
+      "feature3Title": "B2B Toptan",
+      "feature3Desc": "Toptan müşterilere özel fiyat listesi, MOQ ve teklif akışı.",
+      "cta": "B2B Teklif Al"
+    },
+    "certifications": {
+      "title": "Güvenilir üretim, belgeli kalite",
+      "desc": "Borhan Holding kurumsal yönetim anlayışı ve uluslararası kalite standartlarıyla."
+    },
+    "cta": {
+      "title": "Markanız için üretelim",
+      "desc": "Koleksiyon, private label veya ihracat — projenizi konuşalım. Ekibimiz 1 iş günü içinde size dönüş yapar.",
+      "primary": "Teklif İste",
+      "secondary": "İletişime Geç"
+    }
+  },
+  "about": {
+    "badge": "Hakkımızda",
+    "title": "Tekstilde köklü deneyim, dijitalde öncü vizyon",
+    "intro": "Borhan Tekstil A.Ş., 2006 yılından bu yana kumaş üretimi, hazır giyim ve ihracat alanlarında faaliyet göstermektedir. Yurt içi perakende kanallarının yanı sıra Avrupa ve Orta Doğu pazarlarına ihracat gerçekleştirir.",
+    "holdingTitle": "Borhan Holding bünyesinde",
+    "holdingDesc": "Borhan Tekstil; tekstil, inşaat ve doğal taş madenciliği alanlarında faaliyet gösteren Borhan Holding’in kurucu iş kollarından biridir. 2005’te kurulan holding, 200’ü aşkın çalışanı ve 3 sektördeki şirketiyle “Tekstil’den İnşaata, Mermerden Geleceğe” vizyonunu taşır.",
+    "visionTitle": "Vizyon",
+    "visionDesc": "Tekstilde kaliteyi, ihracatta sürekliliği ve üretimde teknolojiyi bir araya getiren öncü bir marka olmak.",
+    "missionTitle": "Misyon",
+    "missionDesc": "Müşteri memnuniyetini ön planda tutarak yenilikçi çözümler üretmek, yerel istihdama katkı sağlamak ve uluslararası pazarda güvenilir bir üretim ortağı olmak.",
+    "portfolioTitle": "Hizmet & Ürün Portföyü",
+    "portfolio": [
+      { "title": "Kumaş Üretimi", "desc": "Dokuma, örme ve özel kumaş; polyester, pamuk ve karışım." },
+      { "title": "Hazır Giyim", "desc": "Erkek, kadın ve çocuk koleksiyonları; private label üretim." },
+      { "title": "İhracat Hizmetleri", "desc": "Avrupa, Orta Doğu ve Afrika pazarlarına doğrudan ihracat." },
+      { "title": "Özel Tasarım", "desc": "Marka & tasarım iş birlikleri; OEM/ODM hizmetleri." }
+    ],
+    "timelineTitle": "Yolculuğumuz",
+    "timeline": [
+      { "year": "2005", "title": "Borhan Holding kuruldu", "desc": "Aile girişimi olarak tekstil temelinde yola çıkıldı." },
+      { "year": "2006", "title": "Borhan Tekstil A.Ş.", "desc": "Kumaş üretimi ve hazır giyimde faaliyete başlandı." },
+      { "year": "2012", "title": "İhracatta büyüme", "desc": "Avrupa ve Orta Doğu pazarlarına doğrudan ihracat." },
+      { "year": "2026", "title": "Dijital & AI dönüşümü", "desc": "E-ticaret altyapısı ve AI Sanal Deneme Kabini yol haritası." }
+    ],
+    "ctaTitle": "Üretim ortağınız olalım",
+    "ctaDesc": "OEM/ODM, private label ve ihracat çözümlerimiz için bizimle iletişime geçin."
+  },
+  "collections": {
+    "badge": "Koleksiyonlar",
+    "title": "Koleksiyonlarımız",
+    "desc": "Erkek, kadın ve çocuk kategorilerinde; kumaş tipi ve sezon bazlı üretim. Tüm ürünler private label ve markanıza özel üretime uygundur.",
+    "filterAll": "Tümü",
+    "categoryMen": "Erkek",
+    "categoryWomen": "Kadın",
+    "categoryKids": "Çocuk",
+    "categoryFabric": "Kumaş",
+    "productCount": "ürün",
+    "detail": {
+      "fabric": "Kumaş",
+      "composition": "Kompozisyon",
+      "sizes": "Bedenler",
+      "colors": "Renkler",
+      "moq": "Min. Sipariş (MOQ)",
+      "model": "Üretim Modeli",
+      "tryOnTitle": "Bu ürünü sanal dene",
+      "tryOnDesc": "AI Sanal Deneme Kabini ile kendi fotoğrafın üzerinde dene — çok yakında.",
+      "tryOnCta": "Üzerimde Dene",
+      "quoteTitle": "Bu ürün için teklif al",
+      "quoteDesc": "Private label, toptan veya OEM/ODM üretim için fiyat talep et.",
+      "related": "Benzer Ürünler",
+      "back": "Koleksiyonlara dön"
+    }
+  },
+  "tryOn": {
+    "badge": "AI Virtual Try-On · Yakında",
+    "title": "Sanal Deneme Kabini",
+    "subtitle": "Yapay zeka ve artırılmış gerçeklik ile müşterileriniz, kıyafetleri satın almadan önce dijital ortamda üzerlerinde deneyebilir.",
+    "opportunity": "** Fırsat ** Tekstil sektöründe AI destekli “Sanal Deneme Kabini” ile iade oranlarını düşürün, satış dönüşümünü artırın ve rakiplerinizden ayrışın.",
+    "whatTitle": "Nedir?",
+    "whatDesc": "AI Virtual Try-On; müşteri fotoğrafı veya avatarı üzerine gerçekçi giysi görüntülemesi yapan, renk, beden ve deseni anlık değiştirebilen bir sistemdir.",
+    "howTitle": "Nasıl Çalışır?",
+    "steps": [
+      { "step": "01", "title": "Görüntü Yükleme", "desc": "Müşteri fotoğraf yükler veya kamera ile anlık görüntü alır." },
+      { "step": "02", "title": "AI Vücut Analizi", "desc": "Yapay zeka vücudu segmente eder; beden ölçülerini hesaplar." },
+      { "step": "03", "title": "Giysi Haritalama", "desc": "Seçilen ürün 3D olarak vücut üzerine gerçekçi biçimde giydirilir." },
+      { "step": "04", "title": "Etkileşimli Seçim", "desc": "Renk, beden ve desen varyasyonları tek tıkla değiştirilir." },
+      { "step": "05", "title": "Satın Al / Paylaş", "desc": "Beğenilen kombinasyon sepete eklenir veya sosyal medyada paylaşılır." }
+    ],
+    "benefitsTitle": "Beklenen Faydalar",
+    "benefits": [
+      { "metric": "Satış Dönüşümü", "value": "+%35", "desc": "Deneme imkânı sunan sayfada sepet tamamlama oranı belirgin artar." },
+      { "metric": "İade Oranı", "value": "−%28", "desc": "Beden ve renk uyumsuzluğundan kaynaklanan iadelerde belirgin düşüş." },
+      { "metric": "Ort. Sepet Değeri", "value": "+%18", "desc": "Cross-sell ve upsell imkânıyla artan ortalama sipariş tutarı." },
+      { "metric": "Müşteri Deneyimi", "value": "Üstün", "desc": "Marka sadakati ve tekrar satın alma eğilimi artar." }
+    ],
+    "waitlistTitle": "Lansmanda ilk siz haberdar olun",
+    "waitlistDesc": "Sanal Deneme Kabini yayına alındığında bilgilendirilmek için e-postanızı bırakın.",
+    "waitlistPlaceholder": "E-posta adresiniz",
+    "waitlistCta": "Beni Haberdar Et",
+    "waitlistSuccess": "Teşekkürler! Lansmanda size haber vereceğiz.",
+    "privacyNote": "Sanal Deneme Kabini’nde işlenen vücut görüntüleri biyometrik veridir; KVKK kapsamında açık rıza ile işlenir ve en geç 24 saat içinde silinir."
+  },
+  "exportB2b": {
+    "badge": "İhracat & B2B",
+    "title": "Dünya pazarına üreten güç",
+    "subtitle": "Avrupa, Orta Doğu ve Afrika pazarlarına doğrudan ihracat; toptan alıcılar ve markalar için OEM/ODM üretim çözümleri.",
+    "marketsTitle": "İhracat Pazarlarımız",
+    "markets": [
+      { "region": "Avrupa Birliği", "desc": "Düzenli sevkiyat ve kalite uyumu." },
+      { "region": "Orta Doğu", "desc": "Büyüyen pazarlara doğrudan ihracat." },
+      { "region": "Afrika", "desc": "Genişleyen ticaret ağı." }
+    ],
+    "servicesTitle": "B2B Hizmetlerimiz",
+    "services": [
+      { "title": "OEM Üretim", "desc": "Sizin tasarımınız, bizim üretim gücümüz." },
+      { "title": "ODM / Private Label", "desc": "Markanıza özel koleksiyon geliştirme ve üretim." },
+      { "title": "Toptan Tedarik", "desc": "Toptan müşterilere özel fiyat listesi ve MOQ." },
+      { "title": "Kalite & Sertifika", "desc": "ISO 9001 standartlarında üretim ve denetim." }
+    ],
+    "formTitle": "B2B Teklif Formu",
+    "formDesc": "İhtiyacınızı paylaşın, ekibimiz 1 iş günü içinde dönüş yapsın.",
+    "fields": {
+      "company": "Firma Adı",
+      "name": "Yetkili Adı",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "country": "Ülke",
+      "type": "Talep Tipi",
+      "typeOem": "OEM / ODM Üretim",
+      "typeWholesale": "Toptan Tedarik",
+      "typeExport": "İhracat",
+      "typeOther": "Diğer",
+      "quantity": "Tahmini Adet",
+      "message": "Mesajınız"
+    },
+    "submit": "Teklif Gönder",
+    "success": "Talebiniz alındı. En kısa sürede dönüş yapacağız.",
+    "error": "Lütfen zorunlu alanları doldurun."
+  },
+  "contact": {
+    "badge": "İletişim",
+    "title": "Bize ulaşın",
+    "subtitle": "Koleksiyon, üretim veya ihracat — aklınızdaki her şey için buradayız.",
+    "infoTitle": "İletişim Bilgileri",
+    "address": "Adres",
+    "addressValue": "Borhan Holding Genel Merkezi, Türkiye",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "web": "Web",
+    "social": "Sosyal Medya",
+    "formTitle": "Mesaj gönderin",
+    "fields": {
+      "name": "Ad Soyad",
+      "email": "E-posta",
+      "subject": "Konu",
+      "message": "Mesajınız"
+    },
+    "submit": "Mesajı Gönder",
+    "success": "Mesajınız gönderildi. Teşekkürler!",
+    "error": "Lütfen tüm alanları doldurun."
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "desc": "Aradığınız sayfa taşınmış veya hiç var olmamış olabilir.",
+    "cta": "Ana Sayfaya Dön"
+  }
+}

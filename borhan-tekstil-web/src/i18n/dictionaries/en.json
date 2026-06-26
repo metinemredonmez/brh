@@ -1,0 +1,259 @@
+{
+  "meta": {
+    "title": "Borhan Textile — Fabric, Apparel & Export",
+    "template": "%s | Borhan Textile",
+    "description": "Borhan Textile Inc. — fabric manufacturing, ready-to-wear and export. Backed by Borhan Holding, ISO 9001 quality OEM/ODM production and a coming-soon AI Virtual Try-On.",
+    "keywords": "Borhan Textile, fabric manufacturing, ready-to-wear, textile export, OEM ODM, private label, AI virtual try-on"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "collections": "Collections",
+    "tryOn": "AI Try-On",
+    "export": "Export & B2B",
+    "contact": "Contact",
+    "cta": "Get a Quote"
+  },
+  "common": {
+    "comingSoon": "Coming Soon",
+    "new": "New",
+    "learnMore": "Learn More",
+    "getQuote": "Request a Quote",
+    "viewAll": "View All",
+    "viewCollection": "View Collection",
+    "tryNow": "Try It On",
+    "explore": "Explore",
+    "send": "Send",
+    "sending": "Sending…",
+    "backHome": "Back to Home",
+    "menu": "Menu",
+    "close": "Close",
+    "group": "A Borhan Holding Company"
+  },
+  "footer": {
+    "tagline": "From textile to digital. A heritage manufacturer uniting quality, export and technology.",
+    "company": "Company",
+    "explore": "Explore",
+    "group": "Group Companies",
+    "contact": "Contact",
+    "holding": "Borhan Holding",
+    "construction": "Borhan Construction",
+    "marble": "Borhan Marble",
+    "rights": "All rights reserved.",
+    "address": "Borhan Holding Headquarters, Türkiye",
+    "legalPrivacy": "Privacy & GDPR",
+    "legalTerms": "Terms of Use",
+    "newsletterTitle": "Stay in the loop",
+    "newsletterDesc": "Drop your email for new collections and the AI Try-On launch.",
+    "newsletterPlaceholder": "Your email address",
+    "subscribe": "Subscribe",
+    "newsletterSuccess": "Thanks! We’ll keep you posted."
+  },
+  "home": {
+    "hero": {
+      "badge": "A Borhan Holding Company · Est. 2006",
+      "titleLine1": "The brand weaving",
+      "titleHighlight": "the future",
+      "titleLine2": "from fabric",
+      "subtitle": "From woven, knitted and custom fabric to ready-to-wear; ISO 9001 OEM/ODM manufacturing power exporting to Europe and the Middle East. Now redefined with artificial intelligence.",
+      "ctaPrimary": "Explore Collections",
+      "ctaSecondary": "AI Try-On",
+      "scroll": "Scroll down"
+    },
+    "stats": {
+      "title": "Borhan Textile in numbers",
+      "founded": "Founded",
+      "foundedValue": "2006",
+      "markets": "Export Markets",
+      "marketsValue": "3 Continents",
+      "capacity": "Annual Capacity",
+      "capacityValue": "High Volume",
+      "quality": "Certification",
+      "qualityValue": "ISO 9001"
+    },
+    "collections": {
+      "label": "Collections",
+      "title": "Production for every taste and season",
+      "desc": "Men’s, women’s and kids’ collections — with private label and brand-specific manufacturing options.",
+      "cta": "All Collections"
+    },
+    "tryOn": {
+      "label": "AI Virtual Try-On",
+      "title": "Virtual Fitting Room",
+      "desc": "Customers try products on their own photo before buying. AI changes color, size and pattern instantly — a chance to be among the first brands in Türkiye to offer it natively.",
+      "bullet1": "+35% target sales conversion",
+      "bullet2": "−28% drop in return rate",
+      "bullet3": "+18% increase in average cart",
+      "cta": "How It Works",
+      "badge": "Coming Soon"
+    },
+    "export": {
+      "label": "Export & B2B",
+      "title": "Manufacturing power for the world",
+      "desc": "Direct export to Europe, the Middle East and Africa; special pricing, MOQ and OEM/ODM production solutions for wholesale buyers.",
+      "feature1Title": "OEM / ODM Production",
+      "feature1Desc": "Brand-specific design, manufacturing and private label services.",
+      "feature2Title": "Direct Export",
+      "feature2Desc": "Logistics-included export to EU, Middle East and Africa markets.",
+      "feature3Title": "B2B Wholesale",
+      "feature3Desc": "Dedicated price lists, MOQ and quote flow for wholesale customers.",
+      "cta": "Get a B2B Quote"
+    },
+    "certifications": {
+      "title": "Trusted production, certified quality",
+      "desc": "Powered by Borhan Holding corporate governance and international quality standards."
+    },
+    "cta": {
+      "title": "Let’s manufacture for your brand",
+      "desc": "Collection, private label or export — let’s talk about your project. Our team replies within 1 business day.",
+      "primary": "Request a Quote",
+      "secondary": "Contact Us"
+    }
+  },
+  "about": {
+    "badge": "About Us",
+    "title": "Heritage in textile, pioneering in digital",
+    "intro": "Borhan Textile Inc. has operated in fabric manufacturing, ready-to-wear and export since 2006. Alongside domestic retail channels, it exports to European and Middle Eastern markets.",
+    "holdingTitle": "Part of Borhan Holding",
+    "holdingDesc": "Borhan Textile is one of the founding business lines of Borhan Holding, which operates in textile, construction and natural stone mining. Founded in 2005, the holding carries its vision — “From Textile to Construction, From Marble to the Future” — with 200+ employees across 3 sectors.",
+    "visionTitle": "Vision",
+    "visionDesc": "To be a pioneering brand uniting quality in textile, continuity in export and technology in production.",
+    "missionTitle": "Mission",
+    "missionDesc": "To create innovative solutions with customer satisfaction first, contribute to local employment, and be a reliable production partner in international markets.",
+    "portfolioTitle": "Service & Product Portfolio",
+    "portfolio": [
+      { "title": "Fabric Manufacturing", "desc": "Woven, knitted and custom fabric; polyester, cotton and blends." },
+      { "title": "Ready-to-Wear", "desc": "Men’s, women’s and kids’ collections; private label production." },
+      { "title": "Export Services", "desc": "Direct export to Europe, the Middle East and Africa." },
+      { "title": "Custom Design", "desc": "Brand & design partnerships; OEM/ODM services." }
+    ],
+    "timelineTitle": "Our Journey",
+    "timeline": [
+      { "year": "2005", "title": "Borhan Holding founded", "desc": "A family venture rooted in textile." },
+      { "year": "2006", "title": "Borhan Textile Inc.", "desc": "Operations began in fabric manufacturing and apparel." },
+      { "year": "2012", "title": "Export growth", "desc": "Direct export to Europe and the Middle East." },
+      { "year": "2026", "title": "Digital & AI transformation", "desc": "E-commerce infrastructure and the AI Virtual Try-On roadmap." }
+    ],
+    "ctaTitle": "Let’s be your production partner",
+    "ctaDesc": "Contact us for our OEM/ODM, private label and export solutions."
+  },
+  "collections": {
+    "badge": "Collections",
+    "title": "Our Collections",
+    "desc": "Men’s, women’s and kids’ categories; production by fabric type and season. All products are suitable for private label and brand-specific manufacturing.",
+    "filterAll": "All",
+    "categoryMen": "Men",
+    "categoryWomen": "Women",
+    "categoryKids": "Kids",
+    "categoryFabric": "Fabric",
+    "productCount": "products",
+    "detail": {
+      "fabric": "Fabric",
+      "composition": "Composition",
+      "sizes": "Sizes",
+      "colors": "Colors",
+      "moq": "Min. Order (MOQ)",
+      "model": "Production Model",
+      "tryOnTitle": "Try this product virtually",
+      "tryOnDesc": "Try it on your own photo with the AI Virtual Try-On — coming very soon.",
+      "tryOnCta": "Try It On",
+      "quoteTitle": "Get a quote for this product",
+      "quoteDesc": "Request pricing for private label, wholesale or OEM/ODM production.",
+      "related": "Related Products",
+      "back": "Back to collections"
+    }
+  },
+  "tryOn": {
+    "badge": "AI Virtual Try-On · Coming Soon",
+    "title": "Virtual Fitting Room",
+    "subtitle": "With AI and augmented reality, your customers can try garments on digitally before buying.",
+    "opportunity": "** Opportunity ** Lower return rates, boost conversion and stand out from competitors with an AI-powered “Virtual Fitting Room” in textile.",
+    "whatTitle": "What is it?",
+    "whatDesc": "AI Virtual Try-On renders realistic garments onto a customer photo or avatar, with color, size and pattern changeable instantly.",
+    "howTitle": "How It Works",
+    "steps": [
+      { "step": "01", "title": "Image Upload", "desc": "The customer uploads a photo or captures one with the camera." },
+      { "step": "02", "title": "AI Body Analysis", "desc": "AI segments the body and estimates measurements." },
+      { "step": "03", "title": "Garment Mapping", "desc": "The selected product is realistically fitted onto the body in 3D." },
+      { "step": "04", "title": "Interactive Selection", "desc": "Color, size and pattern variations change with one tap." },
+      { "step": "05", "title": "Buy / Share", "desc": "The favored combination is added to cart or shared on social media." }
+    ],
+    "benefitsTitle": "Expected Benefits",
+    "benefits": [
+      { "metric": "Sales Conversion", "value": "+35%", "desc": "Cart completion rises notably on pages offering try-on." },
+      { "metric": "Return Rate", "value": "−28%", "desc": "A clear drop in returns caused by size and color mismatch." },
+      { "metric": "Avg. Cart Value", "value": "+18%", "desc": "Higher average order via cross-sell and upsell." },
+      { "metric": "Customer Experience", "value": "Superior", "desc": "Brand loyalty and repeat purchase intent increase." }
+    ],
+    "waitlistTitle": "Be the first to know at launch",
+    "waitlistDesc": "Leave your email to be notified when the Virtual Fitting Room goes live.",
+    "waitlistPlaceholder": "Your email address",
+    "waitlistCta": "Notify Me",
+    "waitlistSuccess": "Thanks! We’ll let you know at launch.",
+    "privacyNote": "Body images processed in the Virtual Fitting Room are biometric data; under GDPR/KVKK they are processed with explicit consent and deleted within 24 hours at most."
+  },
+  "exportB2b": {
+    "badge": "Export & B2B",
+    "title": "Manufacturing power for the world",
+    "subtitle": "Direct export to Europe, the Middle East and Africa; OEM/ODM production solutions for wholesale buyers and brands.",
+    "marketsTitle": "Our Export Markets",
+    "markets": [
+      { "region": "European Union", "desc": "Regular shipments and quality compliance." },
+      { "region": "Middle East", "desc": "Direct export to growing markets." },
+      { "region": "Africa", "desc": "An expanding trade network." }
+    ],
+    "servicesTitle": "Our B2B Services",
+    "services": [
+      { "title": "OEM Production", "desc": "Your design, our manufacturing power." },
+      { "title": "ODM / Private Label", "desc": "Brand-specific collection development and production." },
+      { "title": "Wholesale Supply", "desc": "Dedicated price lists and MOQ for wholesale customers." },
+      { "title": "Quality & Certification", "desc": "Production and audit to ISO 9001 standards." }
+    ],
+    "formTitle": "B2B Quote Form",
+    "formDesc": "Share your needs and our team will reply within 1 business day.",
+    "fields": {
+      "company": "Company Name",
+      "name": "Contact Name",
+      "email": "Email",
+      "phone": "Phone",
+      "country": "Country",
+      "type": "Request Type",
+      "typeOem": "OEM / ODM Production",
+      "typeWholesale": "Wholesale Supply",
+      "typeExport": "Export",
+      "typeOther": "Other",
+      "quantity": "Estimated Quantity",
+      "message": "Your Message"
+    },
+    "submit": "Send Request",
+    "success": "We’ve received your request and will get back to you shortly.",
+    "error": "Please fill in the required fields."
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Get in touch",
+    "subtitle": "Collection, production or export — we’re here for whatever you have in mind.",
+    "infoTitle": "Contact Information",
+    "address": "Address",
+    "addressValue": "Borhan Holding Headquarters, Türkiye",
+    "email": "Email",
+    "phone": "Phone",
+    "web": "Web",
+    "social": "Social Media",
+    "formTitle": "Send a message",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Your Message"
+    },
+    "submit": "Send Message",
+    "success": "Your message has been sent. Thank you!",
+    "error": "Please fill in all fields."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you’re looking for may have moved or never existed.",
+    "cta": "Back to Home"
+  }
+}

@@ -1,0 +1,42 @@
+# Borhan — yerel altyapı (Postgres + Redis)
+# Back-end ve front-end "npm run" ile ayağa kalkar; sadece veritabanı ve cache Docker'da.
+# Not: fal stack 5433/6380 kullandığı için borhan 5434/6381 portlarını kullanır.
+name: borhan
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: borhan-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-borhan}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-borhan}
+      POSTGRES_DB: ${POSTGRES_DB:-borhan}
+    ports:
+      - "5434:5432"
+    volumes:
+      - borhan_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-borhan} -d ${POSTGRES_DB:-borhan}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: borhan-redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6381:6379"
+    volumes:
+      - borhan_redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  borhan_pgdata:
+  borhan_redisdata:
